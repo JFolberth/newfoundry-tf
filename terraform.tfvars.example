@@ -1,0 +1,13 @@
+# --- Required ---
+resource_group_id     = "/subscriptions/35ce8cef-94f9-4dba-9c61-a09396fec7cf/resourceGroups/rg-conhosted-aifoundry-dev-ncus"
+account_name          = "my-new-foundry-account"
+custom_subdomain_name = "my-new-foundry-account" # must be globally unique
+
+# --- Optional (defaults shown) ---
+# location              = "northcentralus"
+# sku_name              = "S0"
+# disable_local_auth    = true
+# public_network_access = "Enabled"
+# project_name          = "test-project"
+# project_display_name  = "test-project"
+# project_description   = "Default Foundry project"
